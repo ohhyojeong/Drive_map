@@ -1,0 +1,6 @@
+# ai/ 전용 가상환경에서 설치한다. backend 환경과 분리할 것.
+# torch 는 pytorch.org 안내에 맞춰 CUDA 빌드를 따로 설치한다.
+pillow
+numpy
+pytest
+# 이후 추가 예정: ultralytics, opencv-python, pycocotools
